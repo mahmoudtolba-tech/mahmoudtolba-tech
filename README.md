@@ -1,109 +1,116 @@
-<!-- 🚀 Modern Animated GitHub Profile README for Mike Brown -->
+<!-- Mahmoud Tolba · GitHub profile README · rebuilt 2026 -->
 
-<!-- Typing intro -->
+<!-- Header -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hey+there%2C+I'm+Mahmoud+Tolba+👋;Cybersecurity+Analyst+%7C+Full-Stack+Engineer;AI+and+Automation+Explorer;Let's+Build+Something+Secure+Together+💻" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&pause=1200&color=3FB950&center=true&vCenter=true&width=760&lines=Mahmoud+Tolba;Security+Engineer+%C3%97+AI+Orchestration;Building+secure%2C+enterprise-grade+platforms;Local-first+AI+%C2%B7+SecOps+%C2%B7+Rust" alt="Mahmoud Tolba" />
+</p>
+
+<p align="center">
+  <a href="https://mahmoudtolba.com"><img src="https://img.shields.io/badge/mahmoudtolba.com-0D1117?style=for-the-badge&logo=hackthebox&logoColor=3FB950" alt="website" /></a>
+  <a href="https://linkedin.com/in/mahmoudtolba-tech"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" /></a>
+  <a href="https://x.com/mtolba_tech"><img src="https://img.shields.io/badge/@mtolba__tech-0D1117?style=for-the-badge&logo=x&logoColor=white" alt="x" /></a>
+  <a href="https://instagram.com/tolba.tech"><img src="https://img.shields.io/badge/tolba.tech-0D1117?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="instagram" /></a>
 </p>
 
 ---
 
+### `~/whoami`
 
-<h2 align="center">💫 About Me</h2>
+```yaml
+Mahmoud Tolba:
+  role:    Security Engineer & AI Systems Builder
+  does:    security operations, automation, multi-agent orchestration
+  builds:  enterprise-grade, security-aware platforms in Rust & Python
+  believes: "secure by default · automated by design · local by choice"
+  status:  wiring systems that run real operations with zero data loss
+```
 
-<p align="center">
-🔭 Currently advancing my <b>Cybersecurity</b> and <b>Workflow Automation</b> expertise<br>
-👯 Open to collaborating on automation and full-stack projects that create impact<br>
-🌱 Learning anything that excites me from <b>automation workflows</b> to <b>ethical hacking</b> ⚡<br>
-💬 Passionate about combining <b>Cybersecurity + AI Automation</b> to build smarter systems
+I work at the seam between **security operations** and **automation**, turning noisy,
+manual, high-stakes work (identity, endpoints, email, DNS, patching, monitoring) into
+**enterprise-grade platforms** that run themselves with zero data loss. I build
+security-aware from the first commit: least-privilege access, role-based control,
+audited actions, secrets kept out of reach, and migrations that never drop a row.
+Lately that means **orchestrating fleets of AI agents** and running assistants
+**entirely on local hardware**, so capability goes up without the data ever leaving the building.
+
+---
+
+### 🛠️ What I work with
+
+**Languages**
+<p>
+  <img src="https://skillicons.dev/icons?i=rust,python,ts,js,bash" />
+</p>
+
+**Backend & APIs**
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,django,nodejs,express,postgres,redis,mongodb,sqlite" />
+</p>
+
+**Frontend**
+<p>
+  <img src="https://skillicons.dev/icons?i=react,angular,tailwind,bootstrap,html,css" />
+</p>
+
+**Infra & platform**
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,kali,docker,kubernetes,nginx,azure,aws,cloudflare,git,github,postman" />
+</p>
+
+**AI, automation & security**
+<p>
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/Ollama-0D1117?style=for-the-badge&logo=ollama&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Home%20Assistant-18BCF2?style=for-the-badge&logo=homeassistant&logoColor=white" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailscale-0D1117?style=for-the-badge&logo=tailscale&logoColor=white" />
+  <img src="https://img.shields.io/badge/Microsoft%20365%20%2F%20Entra-0067B8?style=for-the-badge&logo=microsoft&logoColor=white" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
 </p>
 
 ---
 
-<h2 align="center">🌐 Connect With Me</h2>
-<p align="center">
-  <a href="https://linkedin.com/in/mahmoud-tolba-5brown"><img src="https://skillicons.dev/icons?i=linkedin" width="45" /></a>
-  <a href="https://x.com/mtolba_tech">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/X_logo_2023_original.svg" width="45" />
-</a>
-  <a href="https://instagram.com/tolba.tech"><img src="https://skillicons.dev/icons?i=instagram" width="45" /></a>
-</p>
+### 🚀 What I'm building
+
+- 🏢 **Enterprise-grade platforms:** security-aware from day one, least-privilege access, RBAC, full audit trails, secret isolation, and zero-data-loss deployments.
+- 🧠 **Local-first AI:** voice + chat assistants on self-hosted LLMs (Ollama, Whisper, Piper), no cloud keys, audio in memory only.
+- 🕸️ **Multi-agent orchestration:** one coordination layer driving specialist agents through real, gated workflows.
+- 🔐 **Security & MSP automation:** identity, endpoint, email, and DNS operations turned into safe, auditable pipelines.
+- 🌐 **[mahmoudtolba.com](https://mahmoudtolba.com):** my own platform.
 
 ---
 
-<h2 align="center">💻 Tech Stack</h2>
+### 📊 By the numbers
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,react,redux,flask,django,nodejs,express,bootstrap,tailwind,postgres,mysql,mongodb,sqlite,azure,aws,docker,kubernetes,git,github,nginx,linux,postman" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mahmoudtolba-tech&theme=github_dark" width="92%" />
 </p>
+
+<p align="center">
+  <img height="192" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mahmoudtolba-tech&theme=github_dark" />
+  <img height="192" src="https://github-readme-streak-stats.herokuapp.com/?user=mahmoudtolba-tech&theme=github-dark-blue&hide_border=true&ring=3FB950&fire=3FB950&currStreakLabel=3FB950" />
+</p>
+
+<p align="center">
+  <img height="192" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mahmoudtolba-tech&theme=github_dark" />
+  <img height="192" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mahmoudtolba-tech&theme=github_dark&utcOffset=2" />
+</p>
+
+<!--
+  OPTIONAL: bulletproof contribution snake (never pauses, served from your own repo).
+  Needs the one-time GitHub Action in .github/workflows/snake.yml (see chat). Uncomment after its first run:
+  <p align="center">
+    <img src="https://raw.githubusercontent.com/mahmoudtolba-tech/mahmoudtolba-tech/output/github-contribution-grid-snake-dark.svg" width="92%" />
+  </p>
+-->
 
 ---
 
-<h2 align="center">⚙️ Automation & AI Tools</h2>
-
 <p align="center">
-  <img src="https://img.shields.io/badge/n8n-%23EA4C89.svg?style=for-the-badge&logo=n8n&logoColor=white" />
-  <img src="https://img.shields.io/badge/Zapier-%23FF4A00.svg?style=for-the-badge&logo=zapier&logoColor=white" />
-  <img src="https://img.shields.io/badge/Make%20(Integromat)-%235C2D91.svg?style=for-the-badge&logo=make&logoColor=white" />
-  <img src="https://img.shields.io/badge/ChatGPT-%2300A67E.svg?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Claude-%23000000.svg?style=for-the-badge&logo=anthropic&logoColor=white" />
-  <img src="https://img.shields.io/badge/Copilot-%230F4C81.svg?style=for-the-badge&logo=githubcopilot&logoColor=white" />
+  <em>Automate the predictable. Orchestrate the rest. Keep it local.</em>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mayhemantt/mayhemantt/refs/heads/master/svg/Bottom.svg" width="400px" alt="automation animation" />
+  <img src="https://komarev.com/ghpvc/?username=mahmoudtolba-tech&style=flat-square&color=3FB950&label=profile+views" alt="profile views" />
 </p>
-
----
-
-<h2 align="center">🧰 Tools & Platforms</h2>
-
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=vscode,pycharm,postman,notion,figma,vercel,netlify,arduino,nginx,cmake" />
-  <img src="https://cdn.simpleicons.org/atlassian/0052CC" title="Jira" width="48" />
-  <img src="https://cdn.simpleicons.org/gimp/5C5543" title="GIMP" width="48" />
-</p>
-
----
-
-<h2 align="center">📊 GitHub Stats</h2>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mahmoudtolba-tech&show_icons=true&theme=tokyonight&hide_border=true" height="150" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mahmoudtolba-tech&theme=tokyonight&hide_border=true" height="150" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahmoudtolba-tech&layout=compact&theme=tokyonight&hide_border=true" height="130" />
-</p>
-
-
-
----
-
-<h2 align="center">🧩 Random Dev Quote</h2>
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
-</p>
-
----
-
-<h2 align="center">🚀 Top Contributions</h2>
-
-<p align="center">
-  <img src="https://github-contributor-stats.vercel.app/api?username=mahmoudtolba-tech&limit=5&theme=tokyonight&combine_all_yearly_contributions=true" />
-</p>
-
----
-
-
-
-
-
-<h3 align="center">⚡ "Think Secure. Automate Smart. Code with Purpose." ⚡</h3>
-
-<p align="center">
-  <img src="https://media.giphy.com/media/xTkcEQACH24SMPxIQg/giphy.gif" width="300" alt="Cyber GIF" />
-</p>
-
-<!-- Designed with ❤️ by Mike Brown -->
