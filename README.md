@@ -33,6 +33,9 @@ audited actions, secrets kept out of reach, and migrations that never drop a row
 Lately that means **orchestrating fleets of AI agents** and running assistants
 **entirely on local hardware**, so capability goes up without the data ever leaving the building.
 
+**Available for freelance work** (20–30 h/week, Cairo, UTC+2): secure AI integration and automation — LLM/RAG assistants, workflow automation, and hardened Rust/Python/React/Azure backends.
+Contact: [hello@mahmoudtolba.com](mailto:hello@mahmoudtolba.com) · [mahmoudtolba.com](https://mahmoudtolba.com)
+
 ---
 
 ### 🛠️ What I work with
